@@ -1,6 +1,35 @@
 # WMA_PROJECT_TaskForge.
-TaskForge is a student productivity platform designed to help students organize and manage their academic activities efficiently.
+# Student Task Manager
+## Course
+Web and Mobile Applications 
 
-The application provides a centralized platform for managing assignments, academic tasks, examination schedules, study plans and personal learning goals. Students can organize their work based on subjects, deadlines and priorities while monitoring their productivity through an interactive dashboard.
+## Department
+Electronics and Communication Engineering
 
-The project aims to simplify academic planning and help students maintain a structured approach towards their educational and personal development goals.
+## Team Members
+1. NIHARIKA CHINNAMALKU-25WH1A0455
+
+## Project Description
+A web and mobile application to help students manage academic tasks, assignments, study schedules, examination dates and personal learning goals.
+
+## Technologies Used
+HTML, CSS, JavaScript, Bootstrap, Node.js, SQLite, Flutter
+
+## Weekly Progress
+Week 1 - Project identification
+Week 2 - HTML development
+Week 3 - CSS design
+Week 4 - JavaScript functionality
+Week 5 - Frontend integration
+Week 6 - Bootstrap implementation
+Week 7 - GitHub and deployment
+Week 8 - Node.js backend development
+Week 9 - Database integration
+Week 10 - Flutter development
+Week 11 - Mobile application development
+Week 12 - Application integration
+Week 13 - Testing and debugging
+Week 14 - Final project demonstration
+
+## Project Status
+Under Development
